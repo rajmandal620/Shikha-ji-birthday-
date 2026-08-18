@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Shikha Ji ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#ffd8eb,#efe0ff,#fff2d9);font-family:Georgia,serif;color:#6d3c64;overflow-x:hidden}
+.wrap{min-height:100vh;padding:24px 14px 50px;display:flex;justify-content:center}
+.card{width:min(920px,100%);background:rgba(255,255,255,.82);backdrop-filter:blur(8px);border:2px solid #e4b5d2;border-radius:30px;padding:28px;box-shadow:0 20px 60px #9c6a9140;text-align:center}
+h1{font-size:clamp(42px,8vw,82px);margin:12px 0 0;color:#9b4d83;text-shadow:0 3px 0 #fff}
+h2{font-size:clamp(28px,5vw,48px);margin:4px 0 20px;color:#b85a91}
+.intro{font-family:Arial,sans-serif;font-size:18px;line-height:1.6}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.grid img{width:100%;height:310px;object-fit:cover;border-radius:22px;border:5px solid #fff;box-shadow:0 8px 25px #8b4f7b30;animation:float 4s ease-in-out infinite}
+.grid img:nth-child(2){animation-delay:.5s}.grid img:nth-child(3){animation-delay:1s}.grid img:nth-child(4){animation-delay:1.5s}
+@keyframes float{50%{transform:translateY(-5px)}}
+.wish{font-family:Arial,sans-serif;font-size:20px;line-height:1.8;padding:18px}
+.btn{border:0;border-radius:999px;padding:15px 25px;font-size:17px;background:#b85a91;color:white;cursor:pointer;box-shadow:0 8px 20px #8c426055}
+.note{font-family:Arial,sans-serif;font-size:14px;margin-top:14px;opacity:.7}
+.heart{position:fixed;bottom:-30px;font-size:25px;animation:rise 6s linear forwards;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh) rotate(20deg);opacity:0}}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.grid img{height:360px}.card{padding:18px}}
+</style>
+</head>
+<body>
+<div class="wrap"><main class="card">
+<div style="font-size:42px">🎂 ✨ 💖 ✨ 🎈</div>
+<h1>Happy Birthday</h1><h2>Shikha Ji ❤️</h2>
+<p class="intro">Aaj ka din bahut special hai… kyunki aaj ek bahut hi special insaan ka birthday hai. 🌸</p>
+<div class="grid">
+<img src="photo1.jpg"><img src="photo2.jpg"><img src="photo3.jpg"><img src="photo4.jpg">
+</div>
+<div class="wish">
+<strong>💐 Dil se ek khoobsurat si dua… 💐</strong><br>
+Aapki zindagi hamesha khushiyon se bhari rahe,<br>
+har naya din aapke liye naye sapne aur nayi kamyabi laaye.<br>
+Aap hamesha yunhi muskurati rahen aur<br>
+aapke saare sapne poore hon. ✨<br><br>
+<strong>🎉 Janamdin ki dher saari shubhkamnayein, Shikha Ji! ❤️</strong>
+</div>
+<button class="btn" onclick="startSurprise()">💖 Open Birthday Surprise</button>
+<p class="note">Music button is ready for your audio file. If your phone blocks autoplay, tap the button once.</p>
+<audio id="music" loop preload="auto"></audio>
+</main></div>
+<script>
+function startSurprise(){
+ for(let i=0;i<16;i++){let e=document.createElement('div');e.className='heart';e.textContent=['❤️','💖','✨','🌸'][i%4];e.style.left=Math.random()*100+'vw';e.style.animationDelay=(Math.random()*1.5)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7000)}
+ const a=document.getElementById('music'); if(a.src) a.play().catch(()=>{});
+}
+</script>
+</body></html>
